@@ -33,4 +33,4 @@ def task():
     return jsonify({"status": "task queued"})
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
+    app.run(host="0.0.0.0", port=5000, ssl_context="adhoc")
